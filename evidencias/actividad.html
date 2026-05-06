@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        /*IMPORTACION DE FUENTES*/
+        @font-face {
+            font-family:inter;
+            src: url("inter/Inter.ttf")format("truetype");
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+         @font-face {
+            font-family:inter;
+            src: url("inter/Inter.ttf")format("truetype");
+            font-weight: 700;
+            font-style: bold;
+            font-display: swap;
+        }
+        /* reseteo de estilo */
+        *{
+            margin:0;
+            padding: 0;
+        }
+        /*body*/
+        body{
+            background-color: lightgray;
+            font-family: 'inter',sans-serif;
+        }
+
+        /* bem: bloque(contenedor
+         elemento
+         modificador)
+         */
+
+         .card{
+            /*tamaño*/
+            width: 300px;
+            height:  auto;
+            /* fondo*/
+            background-color: white;
+            /* centrado */
+            margin-top: 20px;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: -27px 28px 15px -3px rgba(0,0,0,0.1);
+            border-radius:15px;
+
+         }
+         .card__empresa{
+            width: auto;
+            height: 100px;
+            background-color: #3E3E40;
+            border-top-left-radius:15px;
+            border-top-right-radius:15px;
+            /*texto*/
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            padding-top:50px ;
+        
+         }
+         .card__flag{
+            background-color:#78fcfc ;
+            height: 60px;
+         }
+         .card__retrato{
+           height: 100px;
+           width: 100px; 
+           display:block;
+           /*distorsion*/
+           object-fit: cover;
+           /*posicionamiento*/
+           margin-left: auto;
+           margin-right: auto;
+           margin-top: -100px;
+           /*borde*/
+           border-radius: 50%;
+           border:white solid 5px;
+                     }
+            .card__nombre{
+                text-align: center;
+                margin-top:20px;
+                margin-left: auto;
+                margin-right: auto;
+                font-size: 20px;
+                /*espaciado entre letras*/
+                letter-spacing: 2px;  
+            }
+            .card__nombre--bold{
+                font-weight:bold;
+            }
+            .card__profesion{
+                text-align: center;
+                letter-spacing: 2px;
+                color: #78fcfc;
+
+
+            }
+            .card__tabla{
+                font: size 12px;
+                width:200px ;
+                margin-left: auto;
+                margin-top: 20px;
+                margin-right: auto;
+            }
+            .card__tabla--atributo{
+                font-weight: bold;
+                color: #78fcfc;
+            }
+
+    </style>
+</head>
+<body>
+    <!--contenedor-->
+    <div class="card">
+        <!--empresa-->
+        <div class="card__empresa">
+            sena cgmlti
+        </div>
+        <!--FLAG(TURQUESA)-->
+        <div class="card__flag"></div>
+        <!---retrato-->
+        <img class="card__retrato" src="retrato.jpg"alt="retrato">
+        <!--nombre-->
+    
+
+        <div class="card__nombre">Tonny 
+                                 <span class="card__nombre--bold">Montana </span>
+        </div>
+        <!--profesion-->
+        <div class="card__profesion">web desing y developer</div>
+        <table class="card__tabla">
+            <tr>
+                <td class="card__tabla--atributo">ID</td>
+                <td>1023901743</td>
+            </tr>
+            <tr>
+                <td class="card__tabla--atributo">documento</td>
+                <td>3134875750</td>
+            </tr>
+            <tr>
+                <td class="card__tabla--atributo">correo</td>
+                <td>alison.gar@example.com</td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
